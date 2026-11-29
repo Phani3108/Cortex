@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-11-28T15:36:34.884Z",
-  "modelCount": 200,
+  "lastUpdated": "2026-11-29T15:38:03.802Z",
+  "modelCount": 199,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -1495,9 +1495,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.2403,
-        "output": 8.4023,
-        "cacheRead": 0.2
+        "input": 0.253,
+        "output": 8.8,
+        "cacheRead": 0.18
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -1585,23 +1585,6 @@
       "contextWindow": 262144,
       "maxOutput": 98304,
       "released": "2025-09-04",
-      "status": "active",
-      "knowledgeCutoff": "2024-12-31"
-    },
-    "kimi-k2": {
-      "id": "kimi-k2",
-      "name": "Kimi K2 0711",
-      "vendor": "moonshotai",
-      "family": "moonshot",
-      "tier": "",
-      "version": "2",
-      "costPer1M": {
-        "input": 0.57,
-        "output": 2.3
-      },
-      "contextWindow": 131072,
-      "maxOutput": 98304,
-      "released": "2025-07-11",
       "status": "active",
       "knowledgeCutoff": "2024-12-31"
     },
@@ -2325,12 +2308,12 @@
       "tier": "oss",
       "version": "20",
       "costPer1M": {
-        "input": 0.03,
-        "output": 0.13,
-        "cacheRead": 0.03
+        "input": 0.075,
+        "output": 0.3,
+        "cacheRead": 0.0375
       },
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 65536,
       "released": "2025-08-05",
       "status": "active",
       "knowledgeCutoff": "2024-06-30"
@@ -2826,9 +2809,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.085,
-        "output": 0.125,
-        "cacheRead": 0.0765
+        "input": 0.078,
+        "output": 0.114,
+        "cacheRead": 0.07
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
