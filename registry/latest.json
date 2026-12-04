@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-03",
+  "version": "2026-12-04",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-03T07:34:42.363Z",
-  "modelCount": 197,
+  "lastUpdated": "2026-12-04T14:56:36.422Z",
+  "modelCount": 199,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -49,7 +49,7 @@
       "default": "llama-3.3-70b-instruct"
     },
     "minimax": {
-      "default": "minimax-m3.1-flash"
+      "default": "minimax-m4"
     },
     "mistralai": {
       "large": "pixtral-large-2502",
@@ -77,9 +77,9 @@
       "oss": "gpt-oss-120b"
     },
     "qwen": {
+      "default": "qwen4-35b-a3b",
       "max": "qwen4-max",
       "flash": "qwen3.8-flash",
-      "default": "qwen3.8-27b",
       "plus": "qwen3.7-plus",
       "coder": "qwen3-coder-next"
     },
@@ -411,7 +411,7 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.051,
+        "input": 0.0503,
         "output": 0.48,
         "cacheRead": 0.018
       },
@@ -428,9 +428,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.2475,
+        "input": 0.2245,
         "output": 4.4,
-        "cacheRead": 0.25
+        "cacheRead": 0.22
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -445,9 +445,9 @@
       "tier": "flash",
       "version": "4",
       "costPer1M": {
-        "input": 0.13,
-        "output": 0.23,
-        "cacheRead": 0.125
+        "input": 0.0458,
+        "output": 0.27,
+        "cacheRead": 0.035
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -479,8 +479,8 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.8882,
-        "output": 1.5082,
+        "input": 0.8485,
+        "output": 1.5217,
         "cacheRead": 0.2
       },
       "contextWindow": 1048576,
@@ -496,9 +496,9 @@
       "tier": "",
       "version": "3.2",
       "costPer1M": {
-        "input": 0.26,
-        "output": 0.38,
-        "cacheRead": 0.13
+        "input": 0.259,
+        "output": 0.8,
+        "cacheRead": 0.14
       },
       "contextWindow": 163840,
       "maxOutput": 147456,
@@ -1072,6 +1072,23 @@
       "released": "2024-07-23",
       "status": "active",
       "knowledgeCutoff": "2023-12-31"
+    },
+    "minimax-m4": {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "vendor": "minimax",
+      "family": "minimax",
+      "tier": "",
+      "version": "4",
+      "costPer1M": {
+        "input": 0.8,
+        "output": 3.1,
+        "cacheRead": 0.05
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 524288,
+      "released": "2026-12-03",
+      "status": "active"
     },
     "minimax-m3.1-flash": {
       "id": "minimax-m3.1-flash",
@@ -2514,6 +2531,23 @@
       "status": "active",
       "knowledgeCutoff": "2021-09-30"
     },
+    "qwen4-35b-a3b": {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "vendor": "qwen",
+      "family": "qwen",
+      "tier": "",
+      "version": "4",
+      "costPer1M": {
+        "input": 0.06,
+        "output": 0.36,
+        "cacheRead": 0.003
+      },
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "released": "2026-12-04",
+      "status": "active"
+    },
     "qwen4-max": {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
@@ -2708,9 +2742,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.107,
-        "output": 0.804,
-        "cacheRead": 0.096
+        "input": 0.117,
+        "output": 0.875,
+        "cacheRead": 0.105
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
