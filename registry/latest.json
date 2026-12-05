@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-04T14:56:36.422Z",
-  "modelCount": 199,
+  "lastUpdated": "2026-12-05T15:42:27.295Z",
+  "modelCount": 203,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -24,6 +24,7 @@
   "highlights": {
     "anthropic": {
       "fable": "claude-fable-5.2",
+      "mythos": "claude-mythos-5.2",
       "haiku": "claude-haiku-5.5",
       "sonnet": "claude-sonnet-5.5",
       "opus": "claude-opus-5.5"
@@ -66,10 +67,10 @@
     "openai": {
       "astra": "gpt-6.2-astra",
       "sol": "gpt-6.2-sol",
+      "default": "gpt-5.6-cyber",
       "terra": "gpt-6.1-terra",
       "luna": "gpt-6-luna",
       "chat": "gpt-chat-latest",
-      "default": "gpt-5.5",
       "pro": "gpt-5.5-pro",
       "mini": "gpt-5.4-mini",
       "nano": "gpt-5.4-nano",
@@ -113,6 +114,62 @@
       "released": "2026-11-09",
       "status": "active",
       "apiId": "claude-fable-5-2"
+    },
+    "claude-mythos-5.2": {
+      "id": "claude-mythos-5.2",
+      "name": "Claude Mythos 5.2",
+      "vendor": "anthropic",
+      "family": "anthropic",
+      "tier": "mythos",
+      "version": "5.2",
+      "costPer1M": {
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.2
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "released": "2026-11-09",
+      "status": "active",
+      "apiId": "claude-mythos-5-2"
+    },
+    "claude-mythos-5": {
+      "id": "claude-mythos-5",
+      "name": "Claude Mythos 5",
+      "vendor": "anthropic",
+      "family": "anthropic",
+      "tier": "mythos",
+      "version": "5",
+      "costPer1M": {
+        "input": 10,
+        "output": 50,
+        "cacheRead": 1
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "released": "2026-10-29",
+      "status": "active",
+      "knowledgeCutoff": "2026-01-01",
+      "apiId": "claude-mythos-5"
+    },
+    "claude-mythos-5.1": {
+      "id": "claude-mythos-5.1",
+      "name": "Claude Mythos 5.1",
+      "vendor": "anthropic",
+      "family": "anthropic",
+      "tier": "mythos",
+      "version": "5.1",
+      "costPer1M": {
+        "input": 10,
+        "output": 50,
+        "cacheRead": 0.25
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "released": "2026-10-29",
+      "status": "active",
+      "knowledgeCutoff": "2026-06-01",
+      "apiId": "claude-mythos-5-1"
     },
     "claude-haiku-5.5": {
       "id": "claude-haiku-5.5",
@@ -428,9 +485,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.2245,
+        "input": 0.1307,
         "output": 4.4,
-        "cacheRead": 0.22
+        "cacheRead": 0.13
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -479,8 +536,8 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.8485,
-        "output": 1.5217,
+        "input": 0.89,
+        "output": 1.5069,
         "cacheRead": 0.2
       },
       "contextWindow": 1048576,
@@ -496,12 +553,12 @@
       "tier": "",
       "version": "3.2",
       "costPer1M": {
-        "input": 0.259,
-        "output": 0.8,
-        "cacheRead": 0.14
+        "input": 0.28,
+        "output": 0.42,
+        "cacheRead": 0.028
       },
       "contextWindow": 163840,
-      "maxOutput": 147456,
+      "maxOutput": 65536,
       "released": "2025-12-01",
       "status": "active"
     },
@@ -787,9 +844,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.09,
-        "output": 0.3,
-        "cacheRead": 0.05
+        "input": 0.0675,
+        "output": 0.225,
+        "cacheRead": 0.0375
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -1098,9 +1155,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.015
+        "input": 0.075,
+        "output": 0.3,
+        "cacheRead": 0.0075
       },
       "contextWindow": 1048576,
       "maxOutput": 524288,
@@ -1493,7 +1550,7 @@
       "version": "3",
       "costPer1M": {
         "input": 0.192,
-        "output": 16,
+        "output": 15.9,
         "cacheRead": 0.182
       },
       "contextWindow": 1048576,
@@ -1526,9 +1583,9 @@
       "tier": "",
       "version": "2.6",
       "costPer1M": {
-        "input": 0.65,
-        "output": 3.41,
-        "cacheRead": 0.15
+        "input": 0.95,
+        "output": 4,
+        "cacheRead": 0.16
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -1619,6 +1676,24 @@
       "maxOutput": 128000,
       "released": "2026-11-17",
       "status": "active"
+    },
+    "gpt-5.6-cyber": {
+      "id": "gpt-5.6-cyber",
+      "name": "GPT-5.6 Cyber",
+      "vendor": "openai",
+      "family": "openai-gpt",
+      "tier": "",
+      "version": "5.6",
+      "costPer1M": {
+        "input": 12.5,
+        "output": 75,
+        "cacheRead": 1.25
+      },
+      "contextWindow": 400000,
+      "maxOutput": 128000,
+      "released": "2026-10-29",
+      "status": "active",
+      "knowledgeCutoff": "2026-02-16"
     },
     "gpt-6.1-terra": {
       "id": "gpt-6.1-terra",
@@ -2254,9 +2329,8 @@
       "tier": "oss",
       "version": "120",
       "costPer1M": {
-        "input": 0.03,
-        "output": 0.187,
-        "cacheRead": 0.03
+        "input": 0.09,
+        "output": 0.36
       },
       "contextWindow": 131072,
       "maxOutput": 117964,
@@ -2742,9 +2816,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.117,
-        "output": 0.875,
-        "cacheRead": 0.105
+        "input": 0.102,
+        "output": 0.765,
+        "cacheRead": 0.092
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2791,9 +2865,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.085,
-        "output": 0.125,
-        "cacheRead": 0.0765
+        "input": 0.083,
+        "output": 0.122,
+        "cacheRead": 0.075
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
@@ -3544,23 +3618,23 @@
   "providerModels": {
     "claude": [
       "claude-fable-5.2",
+      "claude-mythos-5.2",
+      "claude-mythos-5",
+      "claude-mythos-5.1",
       "claude-haiku-5.5",
       "claude-sonnet-5.5",
       "claude-opus-5.5",
-      "claude-fable-5.1",
-      "claude-opus-5",
-      "claude-sonnet-5",
-      "claude-fable-5"
+      "claude-fable-5.1"
     ],
     "codex": [
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
+      "gpt-5.6-cyber",
       "gpt-6.1-terra",
       "gpt-6.1-terra-pro",
-      "gpt-6.1-sol",
-      "gpt-6.1-sol-pro"
+      "gpt-6.1-sol"
     ],
     "gemini": [
       "gemini-4-neon",
@@ -3574,11 +3648,11 @@
     ],
     "cursor": [
       "claude-fable-5.2",
+      "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
-      "gpt-6.1-terra",
+      "gpt-5.6-cyber",
       "gemini-4-neon",
       "gemini-4-hydrogen",
       "gemini-4-carbon",
@@ -3588,22 +3662,22 @@
     ],
     "copilot": [
       "claude-fable-5.2",
+      "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
-      "gpt-6.1-terra",
+      "gpt-5.6-cyber",
       "gemini-4-neon",
       "gemini-4-hydrogen",
       "gemini-4-carbon"
     ],
     "windsurf": [
       "claude-fable-5.2",
+      "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
-      "gpt-6.1-terra",
+      "gpt-5.6-cyber",
       "gemini-4-neon",
       "gemini-4-hydrogen",
       "gemini-4-carbon"
@@ -3613,31 +3687,31 @@
       "gemini-4-hydrogen",
       "gemini-4-carbon",
       "claude-fable-5.2",
+      "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
       "gpt-6.2-astra",
       "gpt-6.2-sol",
-      "gpt-6.1-terra"
+      "gpt-5.6-cyber"
     ],
     "kiro": [
       "claude-fable-5.2",
+      "claude-mythos-5.2",
+      "claude-mythos-5",
+      "claude-mythos-5.1",
       "claude-haiku-5.5",
       "claude-sonnet-5.5",
       "claude-opus-5.5",
-      "claude-fable-5.1",
-      "claude-opus-5",
-      "claude-sonnet-5",
-      "claude-fable-5"
+      "claude-fable-5.1"
     ],
     "openai": [
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
+      "gpt-5.6-cyber",
       "gpt-6.1-terra",
       "gpt-6.1-terra-pro",
-      "gpt-6.1-sol",
-      "gpt-6.1-sol-pro"
+      "gpt-6.1-sol"
     ]
   },
   "subscriptionProviders": {
