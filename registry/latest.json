@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-05",
+  "version": "2026-12-06",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-05T15:42:27.295Z",
-  "modelCount": 203,
+  "lastUpdated": "2026-12-06T15:44:14.488Z",
+  "modelCount": 195,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -55,10 +55,9 @@
     "mistralai": {
       "large": "pixtral-large-2502",
       "small": "mistral-small-2603",
-      "devstral": "devstral-2512",
       "ministral": "ministral-14b-2512",
       "codestral": "codestral-2508",
-      "default": "mistral-saba"
+      "default": "mistral-nemo"
     },
     "moonshotai": {
       "default": "kimi-k3.1-pro",
@@ -502,12 +501,12 @@
       "tier": "flash",
       "version": "4",
       "costPer1M": {
-        "input": 0.0458,
-        "output": 0.27,
-        "cacheRead": 0.035
+        "input": 0.06,
+        "output": 0.18,
+        "cacheRead": 0.015
       },
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 384000,
       "released": "2026-07-31",
       "status": "active"
     },
@@ -640,11 +639,11 @@
       "tier": "chat",
       "version": null,
       "costPer1M": {
-        "input": 0.2574,
-        "output": 1.0287
+        "input": 0.32,
+        "output": 0.89
       },
       "contextWindow": 163840,
-      "maxOutput": 16000,
+      "maxOutput": 16384,
       "released": "2024-12-26",
       "status": "active",
       "knowledgeCutoff": "2024-07-31"
@@ -1281,23 +1280,6 @@
       "released": "2026-03-16",
       "status": "active"
     },
-    "devstral-2512": {
-      "id": "devstral-2512",
-      "name": "Devstral 2 2512",
-      "vendor": "mistralai",
-      "family": "mistral",
-      "tier": "devstral",
-      "version": "2512",
-      "costPer1M": {
-        "input": 0.4,
-        "output": 2,
-        "cacheRead": 0.04
-      },
-      "contextWindow": 262144,
-      "maxOutput": 209715,
-      "released": "2025-12-09",
-      "status": "active"
-    },
     "ministral-14b-2512": {
       "id": "ministral-14b-2512",
       "name": "Ministral 3 14B 2512",
@@ -1418,24 +1400,6 @@
       "status": "active",
       "knowledgeCutoff": "2023-10-31"
     },
-    "mistral-saba": {
-      "id": "mistral-saba",
-      "name": "Saba",
-      "vendor": "mistralai",
-      "family": "mistral",
-      "tier": "",
-      "version": null,
-      "costPer1M": {
-        "input": 0.2,
-        "output": 0.6,
-        "cacheRead": 0.02
-      },
-      "contextWindow": 32768,
-      "maxOutput": 26214,
-      "released": "2025-02-17",
-      "status": "active",
-      "knowledgeCutoff": "2024-09-30"
-    },
     "mistral-small-24b-instruct-2501": {
       "id": "mistral-small-24b-instruct-2501",
       "name": "Mistral Small 3",
@@ -1452,24 +1416,6 @@
       "released": "2025-01-30",
       "status": "active",
       "knowledgeCutoff": "2023-10-31"
-    },
-    "mistral-large-2407": {
-      "id": "mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "vendor": "mistralai",
-      "family": "mistral",
-      "tier": "large",
-      "version": "2407",
-      "costPer1M": {
-        "input": 2,
-        "output": 6,
-        "cacheRead": 0.2
-      },
-      "contextWindow": 131072,
-      "maxOutput": 104857,
-      "released": "2024-11-19",
-      "status": "active",
-      "knowledgeCutoff": "2024-03-31"
     },
     "mistral-nemo": {
       "id": "mistral-nemo",
@@ -1488,42 +1434,6 @@
       "status": "active",
       "knowledgeCutoff": "2024-04-30"
     },
-    "mixtral-8x22b-instruct": {
-      "id": "mixtral-8x22b-instruct",
-      "name": "Mixtral 8x22B Instruct",
-      "vendor": "mistralai",
-      "family": "mistral",
-      "tier": "",
-      "version": "8",
-      "costPer1M": {
-        "input": 2,
-        "output": 6,
-        "cacheRead": 0.2
-      },
-      "contextWindow": 65536,
-      "maxOutput": 52428,
-      "released": "2024-04-17",
-      "status": "active",
-      "knowledgeCutoff": "2024-01-31"
-    },
-    "mistral-large": {
-      "id": "mistral-large",
-      "name": "Mistral Large",
-      "vendor": "mistralai",
-      "family": "mistral",
-      "tier": "large",
-      "version": null,
-      "costPer1M": {
-        "input": 2,
-        "output": 6,
-        "cacheRead": 0.2
-      },
-      "contextWindow": 128000,
-      "maxOutput": 102400,
-      "released": "2024-02-26",
-      "status": "active",
-      "knowledgeCutoff": "2024-11-30"
-    },
     "kimi-k3.1-pro": {
       "id": "kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
@@ -1533,7 +1443,7 @@
       "version": "3.1",
       "costPer1M": {
         "input": 0.253,
-        "output": 8.8,
+        "output": 8.1,
         "cacheRead": 0.18
       },
       "contextWindow": 1048576,
@@ -2346,12 +2256,12 @@
       "tier": "oss",
       "version": "20",
       "costPer1M": {
-        "input": 0.17,
-        "output": 0.36,
-        "cacheRead": 0.09
+        "input": 0.03,
+        "output": 0.13,
+        "cacheRead": 0.03
       },
       "contextWindow": 131072,
-      "maxOutput": 65536,
+      "maxOutput": 117964,
       "released": "2025-08-05",
       "status": "active",
       "knowledgeCutoff": "2024-06-30"
@@ -2553,57 +2463,6 @@
       "released": "2024-05-13",
       "status": "active",
       "knowledgeCutoff": "2023-10-31"
-    },
-    "gpt-3.5-turbo-0613": {
-      "id": "gpt-3.5-turbo-0613",
-      "name": "GPT-3.5 Turbo (older v0613)",
-      "vendor": "openai",
-      "family": "openai-gpt",
-      "tier": "",
-      "version": "3.5",
-      "costPer1M": {
-        "input": 1,
-        "output": 2
-      },
-      "contextWindow": 4095,
-      "maxOutput": 3685,
-      "released": "2024-01-25",
-      "status": "active",
-      "knowledgeCutoff": "2021-09-30"
-    },
-    "gpt-3.5-turbo-16k": {
-      "id": "gpt-3.5-turbo-16k",
-      "name": "GPT-3.5 Turbo 16k",
-      "vendor": "openai",
-      "family": "openai-gpt",
-      "tier": "",
-      "version": "3.5",
-      "costPer1M": {
-        "input": 3,
-        "output": 4
-      },
-      "contextWindow": 16385,
-      "maxOutput": 4096,
-      "released": "2023-08-28",
-      "status": "active",
-      "knowledgeCutoff": "2021-09-30"
-    },
-    "gpt-4": {
-      "id": "gpt-4",
-      "name": "GPT-4",
-      "vendor": "openai",
-      "family": "openai-gpt",
-      "tier": "",
-      "version": "4",
-      "costPer1M": {
-        "input": 30,
-        "output": 60
-      },
-      "contextWindow": 8191,
-      "maxOutput": 4096,
-      "released": "2023-05-28",
-      "status": "active",
-      "knowledgeCutoff": "2021-09-30"
     },
     "qwen4-35b-a3b": {
       "id": "qwen4-35b-a3b",
@@ -2816,9 +2675,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.102,
-        "output": 0.765,
-        "cacheRead": 0.092
+        "input": 0.12,
+        "output": 0.9,
+        "cacheRead": 0.108
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2865,9 +2724,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.083,
-        "output": 0.122,
-        "cacheRead": 0.075
+        "input": 0.085,
+        "output": 0.125,
+        "cacheRead": 0.0765
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
