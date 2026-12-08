@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-07",
+  "version": "2026-12-08",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-07T19:44:49.734Z",
-  "modelCount": 195,
+  "lastUpdated": "2026-12-08T18:37:40.613Z",
+  "modelCount": 196,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -37,8 +37,8 @@
       "r1": "deepseek-r1-0528"
     },
     "google": {
+      "nano": "gemini-nano-banana-3",
       "default": "gemini-4-neon",
-      "nano": "gemini-nano-banana-2.1",
       "flash": "gemini-3.8-flash",
       "flash-lite": "gemini-3.5-flash-lite",
       "gemma": "gemma-4-26b-a4b-it",
@@ -54,9 +54,9 @@
     },
     "mistralai": {
       "large": "pixtral-large-2502",
+      "medium": "mistral-medium-3-5",
       "small": "mistral-small-2603",
       "ministral": "ministral-14b-2512",
-      "codestral": "codestral-2508",
       "default": "mistral-nemo"
     },
     "moonshotai": {
@@ -467,7 +467,7 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.0503,
+        "input": 0.05,
         "output": 0.48,
         "cacheRead": 0.018
       },
@@ -501,12 +501,12 @@
       "tier": "flash",
       "version": "4",
       "costPer1M": {
-        "input": 0.06,
-        "output": 0.18,
-        "cacheRead": 0.015
+        "input": 0.0458,
+        "output": 0.27,
+        "cacheRead": 0.035
       },
       "contextWindow": 1048576,
-      "maxOutput": 384000,
+      "maxOutput": 943718,
       "released": "2026-07-31",
       "status": "active"
     },
@@ -535,8 +535,8 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.6964,
-        "output": 1.5357,
+        "input": 0.7353,
+        "output": 1.5087,
         "cacheRead": 0.21
       },
       "contextWindow": 1048576,
@@ -647,6 +647,22 @@
       "released": "2024-12-26",
       "status": "active",
       "knowledgeCutoff": "2024-07-31"
+    },
+    "gemini-nano-banana-3": {
+      "id": "gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "google",
+      "family": "gemini",
+      "tier": "nano",
+      "version": "3",
+      "costPer1M": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "contextWindow": 131072,
+      "maxOutput": 65536,
+      "released": "2026-12-08",
+      "status": "active"
     },
     "gemini-4-neon": {
       "id": "gemini-4-neon",
@@ -843,9 +859,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.0765,
-        "output": 0.2295,
-        "cacheRead": 0.0383
+        "input": 0.09,
+        "output": 0.27,
+        "cacheRead": 0.045
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -980,11 +996,12 @@
       "tier": "gemma",
       "version": "3",
       "costPer1M": {
-        "input": 0.05,
-        "output": 0.1
+        "input": 0.04,
+        "output": 0.05,
+        "cacheRead": 0.02
       },
       "contextWindow": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "released": "2025-03-13",
       "status": "active",
       "knowledgeCutoff": "2024-08-31"
@@ -1259,8 +1276,7 @@
       "contextWindow": 262144,
       "maxOutput": 209715,
       "released": "2026-04-30",
-      "status": "deprecated",
-      "expires": "2027-01-31"
+      "status": "active"
     },
     "mistral-small-2603": {
       "id": "mistral-small-2603",
@@ -1362,7 +1378,8 @@
       "contextWindow": 256000,
       "maxOutput": 204800,
       "released": "2025-08-01",
-      "status": "active",
+      "status": "deprecated",
+      "expires": "2026-12-31",
       "knowledgeCutoff": "2025-03-31"
     },
     "mistral-small-3.2-24b-instruct": {
@@ -1376,7 +1393,7 @@
         "input": 0.075,
         "output": 0.2
       },
-      "contextWindow": 256000,
+      "contextWindow": 131072,
       "maxOutput": 16384,
       "released": "2025-06-20",
       "status": "active",
@@ -1818,9 +1835,9 @@
       "tier": "sol",
       "version": "5.6",
       "costPer1M": {
-        "input": 5,
-        "output": 30,
-        "cacheRead": 0.5
+        "input": 5.5,
+        "output": 33,
+        "cacheRead": 0.55
       },
       "contextWindow": 1050000,
       "maxOutput": 128000,
@@ -2460,7 +2477,8 @@
       "contextWindow": 128000,
       "maxOutput": 4096,
       "released": "2024-05-13",
-      "status": "active",
+      "status": "deprecated",
+      "expires": "2027-01-13",
       "knowledgeCutoff": "2023-10-31"
     },
     "qwen4-35b-a3b": {
@@ -2539,9 +2557,9 @@
       "tier": "flash",
       "version": "3.8",
       "costPer1M": {
-        "input": 0.15,
-        "output": 0.47,
-        "cacheRead": 0.016
+        "input": 0.113,
+        "output": 0.382,
+        "cacheRead": 0.014
       },
       "contextWindow": 1000000,
       "maxOutput": 131072,
@@ -2607,9 +2625,9 @@
       "tier": "plus",
       "version": "3.7",
       "costPer1M": {
-        "input": 0.32,
-        "output": 1.28,
-        "cacheRead": 0.064
+        "input": 0.2208,
+        "output": 0.8808,
+        "cacheRead": 0.0448
       },
       "contextWindow": 1000000,
       "maxOutput": 131072,
@@ -2657,9 +2675,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.25,
+        "input": 0.249,
         "output": 2.43,
-        "cacheRead": 0.025
+        "cacheRead": 0.0249
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2674,9 +2692,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.117,
-        "output": 0.878,
-        "cacheRead": 0.105
+        "input": 0.115,
+        "output": 0.864,
+        "cacheRead": 0.104
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2723,9 +2741,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.085,
-        "output": 0.125,
-        "cacheRead": 0.0765
+        "input": 0.083,
+        "output": 0.122,
+        "cacheRead": 0.075
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
@@ -3237,9 +3255,9 @@
       "tier": "flash",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.0356,
-        "output": 0.0784,
-        "cacheRead": 0.03
+        "input": 0.105,
+        "output": 0.34,
+        "cacheRead": 0.02
       },
       "contextWindow": 1048576,
       "maxOutput": 131072,
@@ -3288,9 +3306,9 @@
       "tier": "",
       "version": "5.1",
       "costPer1M": {
-        "input": 1.4,
-        "output": 4.4,
-        "cacheRead": 0.26
+        "input": 0.7644,
+        "output": 2.4024,
+        "cacheRead": 0.142
       },
       "contextWindow": 204800,
       "maxOutput": 131072,
@@ -3495,14 +3513,14 @@
       "gpt-6.1-sol"
     ],
     "gemini": [
+      "gemini-nano-banana-3",
       "gemini-4-neon",
       "gemini-4-hydrogen",
       "gemini-4-carbon",
       "gemini-4-argon",
       "gemini-nano-banana-2.1",
       "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.5-flash-lite"
+      "gemini-3.7-flash"
     ],
     "cursor": [
       "claude-fable-5.2",
@@ -3511,9 +3529,9 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
+      "gemini-nano-banana-3",
       "gemini-4-neon",
       "gemini-4-hydrogen",
-      "gemini-4-carbon",
       "grok-4.7",
       "grok-4.6",
       "grok-4.5"
@@ -3525,9 +3543,9 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
+      "gemini-nano-banana-3",
       "gemini-4-neon",
-      "gemini-4-hydrogen",
-      "gemini-4-carbon"
+      "gemini-4-hydrogen"
     ],
     "windsurf": [
       "claude-fable-5.2",
@@ -3536,14 +3554,14 @@
       "gpt-6.2-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
+      "gemini-nano-banana-3",
       "gemini-4-neon",
-      "gemini-4-hydrogen",
-      "gemini-4-carbon"
+      "gemini-4-hydrogen"
     ],
     "antigravity": [
+      "gemini-nano-banana-3",
       "gemini-4-neon",
       "gemini-4-hydrogen",
-      "gemini-4-carbon",
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-haiku-5.5",
