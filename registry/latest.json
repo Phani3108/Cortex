@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-10",
+  "version": "2026-12-11",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-10T22:55:09.794Z",
-  "modelCount": 196,
+  "lastUpdated": "2026-12-11T23:38:42.873Z",
+  "modelCount": 194,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -64,7 +64,7 @@
       "code": "kimi-k2.7-code"
     },
     "openai": {
-      "astra": "gpt-6.2-astra",
+      "astra": "gpt-6.3-astra",
       "sol": "gpt-6.2-sol",
       "default": "gpt-5.6-cyber",
       "terra": "gpt-6.1-terra",
@@ -467,12 +467,12 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.12,
+        "input": 0.05,
         "output": 0.48,
-        "cacheRead": 0.0024
+        "cacheRead": 0.018
       },
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "released": "2026-09-10",
       "status": "active"
     },
@@ -535,9 +535,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.6035,
+        "input": 0.4615,
         "output": 1.5157,
-        "cacheRead": 0.22
+        "cacheRead": 0.23
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -859,9 +859,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.0329,
-        "output": 0.1206,
-        "cacheRead": 0.0092
+        "input": 0.0675,
+        "output": 0.2025,
+        "cacheRead": 0.0338
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -1508,9 +1508,9 @@
       "tier": "",
       "version": "2.6",
       "costPer1M": {
-        "input": 0.95,
-        "output": 4,
-        "cacheRead": 0.16
+        "input": 0.65,
+        "output": 3.41,
+        "cacheRead": 0.15
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -1532,6 +1532,23 @@
       "contextWindow": 262144,
       "maxOutput": 235929,
       "released": "2026-01-27",
+      "status": "active"
+    },
+    "gpt-6.3-astra": {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "openai",
+      "family": "openai-gpt",
+      "tier": "astra",
+      "version": "6.3",
+      "costPer1M": {
+        "input": 8,
+        "output": 40,
+        "cacheRead": 0.4
+      },
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "released": "2026-12-11",
       "status": "active"
     },
     "gpt-6.2-astra": {
@@ -1834,9 +1851,9 @@
       "tier": "sol",
       "version": "5.6",
       "costPer1M": {
-        "input": 5.5,
-        "output": 33,
-        "cacheRead": 0.55
+        "input": 5,
+        "output": 30,
+        "cacheRead": 0.5
       },
       "contextWindow": 1050000,
       "maxOutput": 128000,
@@ -2171,24 +2188,6 @@
       "released": "2025-11-13",
       "status": "active"
     },
-    "gpt-5-pro": {
-      "id": "gpt-5-pro",
-      "name": "GPT-5 Pro",
-      "vendor": "openai",
-      "family": "openai-gpt",
-      "tier": "pro",
-      "version": "5",
-      "costPer1M": {
-        "input": 15,
-        "output": 120
-      },
-      "contextWindow": 400000,
-      "maxOutput": 128000,
-      "released": "2025-10-06",
-      "status": "deprecated",
-      "expires": "2026-12-11",
-      "knowledgeCutoff": "2024-09-30"
-    },
     "gpt-5": {
       "id": "gpt-5",
       "name": "GPT-5",
@@ -2204,8 +2203,7 @@
       "contextWindow": 400000,
       "maxOutput": 128000,
       "released": "2025-08-07",
-      "status": "deprecated",
-      "expires": "2026-12-11",
+      "status": "active",
       "knowledgeCutoff": "2024-09-30"
     },
     "gpt-5-mini": {
@@ -2218,13 +2216,12 @@
       "costPer1M": {
         "input": 0.25,
         "output": 2,
-        "cacheRead": 0.025
+        "cacheRead": 0.03
       },
       "contextWindow": 400000,
-      "maxOutput": 128000,
+      "maxOutput": 360000,
       "released": "2025-08-07",
-      "status": "deprecated",
-      "expires": "2026-12-11",
+      "status": "active",
       "knowledgeCutoff": "2024-05-31"
     },
     "gpt-5-nano": {
@@ -2237,13 +2234,12 @@
       "costPer1M": {
         "input": 0.05,
         "output": 0.4,
-        "cacheRead": 0.005
+        "cacheRead": 0.01
       },
       "contextWindow": 400000,
-      "maxOutput": 128000,
+      "maxOutput": 360000,
       "released": "2025-08-07",
-      "status": "deprecated",
-      "expires": "2026-12-11",
+      "status": "active",
       "knowledgeCutoff": "2024-05-31"
     },
     "gpt-oss-120b": {
@@ -2279,43 +2275,6 @@
       "maxOutput": 117964,
       "released": "2025-08-05",
       "status": "active",
-      "knowledgeCutoff": "2024-06-30"
-    },
-    "o3-pro": {
-      "id": "o3-pro",
-      "name": "o3 Pro",
-      "vendor": "openai",
-      "family": "openai-reasoning",
-      "tier": "pro",
-      "version": "3",
-      "costPer1M": {
-        "input": 20,
-        "output": 80
-      },
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "released": "2025-06-10",
-      "status": "deprecated",
-      "expires": "2026-12-11",
-      "knowledgeCutoff": "2024-06-30"
-    },
-    "o3": {
-      "id": "o3",
-      "name": "o3",
-      "vendor": "openai",
-      "family": "openai-reasoning",
-      "tier": "",
-      "version": "3",
-      "costPer1M": {
-        "input": 2,
-        "output": 8,
-        "cacheRead": 0.5
-      },
-      "contextWindow": 200000,
-      "maxOutput": 100000,
-      "released": "2025-04-16",
-      "status": "deprecated",
-      "expires": "2026-12-11",
       "knowledgeCutoff": "2024-06-30"
     },
     "gpt-4.1": {
@@ -2573,12 +2532,12 @@
       "tier": "",
       "version": "3.8",
       "costPer1M": {
-        "input": 0.06,
-        "output": 1.96,
-        "cacheRead": 0.059
+        "input": 0.04,
+        "output": 1.35,
+        "cacheRead": 0.018
       },
       "contextWindow": 1024000,
-      "maxOutput": 235929,
+      "maxOutput": 65536,
       "released": "2026-08-14",
       "status": "active"
     },
@@ -2691,9 +2650,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.12,
-        "output": 0.9,
-        "cacheRead": 0.108
+        "input": 0.116,
+        "output": 0.872,
+        "cacheRead": 0.105
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2740,9 +2699,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.083,
-        "output": 0.122,
-        "cacheRead": 0.075
+        "input": 0.085,
+        "output": 0.125,
+        "cacheRead": 0.0765
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
@@ -2890,12 +2849,11 @@
       "tier": "",
       "version": "3",
       "costPer1M": {
-        "input": 0.1,
-        "output": 1.1,
-        "cacheRead": 0.07
+        "input": 0.09,
+        "output": 1.1
       },
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 16384,
       "released": "2025-09-11",
       "status": "active",
       "knowledgeCutoff": "2025-09-30"
@@ -3501,14 +3459,14 @@
       "claude-fable-5.1"
     ],
     "codex": [
+      "gpt-6.3-astra",
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
       "gpt-5.6-cyber",
       "gpt-6.1-terra",
-      "gpt-6.1-terra-pro",
-      "gpt-6.1-sol"
+      "gpt-6.1-terra-pro"
     ],
     "gemini": [
       "gemini-nano-banana-3",
@@ -3524,7 +3482,7 @@
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "gpt-6.2-astra",
+      "gpt-6.3-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
       "gemini-nano-banana-3",
@@ -3538,7 +3496,7 @@
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "gpt-6.2-astra",
+      "gpt-6.3-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
       "gemini-nano-banana-3",
@@ -3549,7 +3507,7 @@
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "gpt-6.2-astra",
+      "gpt-6.3-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber",
       "gemini-nano-banana-3",
@@ -3563,7 +3521,7 @@
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-haiku-5.5",
-      "gpt-6.2-astra",
+      "gpt-6.3-astra",
       "gpt-6.2-sol",
       "gpt-5.6-cyber"
     ],
@@ -3578,14 +3536,14 @@
       "claude-fable-5.1"
     ],
     "openai": [
+      "gpt-6.3-astra",
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
       "gpt-5.6-cyber",
       "gpt-6.1-terra",
-      "gpt-6.1-terra-pro",
-      "gpt-6.1-sol"
+      "gpt-6.1-terra-pro"
     ]
   },
   "subscriptionProviders": {
