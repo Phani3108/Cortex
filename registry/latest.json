@@ -1,12 +1,12 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-12T22:18:35.589Z",
+  "lastUpdated": "2026-12-13T21:46:00.605Z",
   "modelCount": 194,
   "vendors": {
     "anthropic": "Anthropic",
@@ -467,12 +467,12 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.15,
-        "output": 0.2,
-        "cacheRead": 0.02
+        "input": 0.14,
+        "output": 0.42,
+        "cacheRead": 0.0042
       },
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "released": "2026-09-10",
       "status": "active"
     },
@@ -2650,9 +2650,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.117,
-        "output": 0.878,
-        "cacheRead": 0.105
+        "input": 0.12,
+        "output": 0.9,
+        "cacheRead": 0.108
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2781,12 +2781,12 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.45,
-        "output": 3,
-        "cacheRead": 0.22
+        "input": 0.6,
+        "output": 3.6,
+        "cacheRead": 0.12
       },
       "contextWindow": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 64000,
       "released": "2026-02-16",
       "status": "active"
     },
@@ -3245,9 +3245,9 @@
       "tier": "",
       "version": "5.2",
       "costPer1M": {
-        "input": 0.007,
-        "output": 5.8,
-        "cacheRead": 0.006
+        "input": 0.62,
+        "output": 2.42,
+        "cacheRead": 0.14
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -3346,14 +3346,15 @@
       "tier": "",
       "version": "4.7",
       "costPer1M": {
-        "input": 0.4,
-        "output": 1.75,
-        "cacheRead": 0.08
+        "input": 0.6,
+        "output": 2.2,
+        "cacheRead": 0.11
       },
       "contextWindow": 202752,
       "maxOutput": 131072,
       "released": "2025-12-22",
-      "status": "active"
+      "status": "deprecated",
+      "expires": "2026-12-31"
     },
     "glm-4.6v": {
       "id": "glm-4.6v",
