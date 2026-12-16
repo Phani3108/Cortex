@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-15",
+  "version": "2026-12-16",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-15T01:57:05.037Z",
-  "modelCount": 195,
+  "lastUpdated": "2026-12-16T02:24:28.113Z",
+  "modelCount": 196,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -77,9 +77,9 @@
       "oss": "gpt-oss-120b"
     },
     "qwen": {
+      "flash": "qwen3.8-flash-next",
       "default": "qwen4-35b-a3b",
       "max": "qwen4-max",
-      "flash": "qwen3.8-flash",
       "plus": "qwen3.7-plus",
       "coder": "qwen3-coder-next"
     },
@@ -451,12 +451,12 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.1,
-        "output": 0.4,
-        "cacheRead": 0.002
+        "input": 0.3,
+        "output": 1.2,
+        "cacheRead": 0.006
       },
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "released": "2026-12-14",
       "status": "active"
     },
@@ -502,9 +502,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.55,
-        "output": 2,
-        "cacheRead": 0.3
+        "input": 1.32,
+        "output": 3.96,
+        "cacheRead": 0.044
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -553,9 +553,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.7082,
-        "output": 1.5013,
-        "cacheRead": 0.3
+        "input": 0.5612,
+        "output": 1.5451,
+        "cacheRead": 0.22
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -657,11 +657,11 @@
       "tier": "chat",
       "version": null,
       "costPer1M": {
-        "input": 0.32,
-        "output": 0.89
+        "input": 0.2574,
+        "output": 1.0287
       },
       "contextWindow": 163840,
-      "maxOutput": 16384,
+      "maxOutput": 16000,
       "released": "2024-12-26",
       "status": "active",
       "knowledgeCutoff": "2024-07-31"
@@ -1496,9 +1496,9 @@
       "tier": "",
       "version": "3",
       "costPer1M": {
-        "input": 1.5,
-        "output": 7.5,
-        "cacheRead": 0.15
+        "input": 0.192,
+        "output": 15.9,
+        "cacheRead": 0.182
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -2464,6 +2464,23 @@
       "expires": "2027-01-13",
       "knowledgeCutoff": "2023-10-31"
     },
+    "qwen3.8-flash-next": {
+      "id": "qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "vendor": "qwen",
+      "family": "qwen",
+      "tier": "flash",
+      "version": "3.8",
+      "costPer1M": {
+        "input": 0.15,
+        "output": 0.5,
+        "cacheRead": 0.03
+      },
+      "contextWindow": 262144,
+      "maxOutput": 32768,
+      "released": "2026-12-15",
+      "status": "active"
+    },
     "qwen4-35b-a3b": {
       "id": "qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
@@ -2674,9 +2691,9 @@
       "tier": "",
       "version": "3.6",
       "costPer1M": {
-        "input": 0.12,
-        "output": 0.9,
-        "cacheRead": 0.108
+        "input": 0.117,
+        "output": 0.878,
+        "cacheRead": 0.105
       },
       "contextWindow": 262144,
       "maxOutput": 65536,
@@ -2723,9 +2740,9 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.085,
-        "output": 0.125,
-        "cacheRead": 0.0765
+        "input": 0.071,
+        "output": 0.104,
+        "cacheRead": 0.064
       },
       "contextWindow": 262144,
       "maxOutput": 40960,
@@ -2772,12 +2789,12 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.14,
+        "input": 0.15,
         "output": 1,
         "cacheRead": 0.05
       },
       "contextWindow": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 235929,
       "released": "2026-02-25",
       "status": "active"
     },
@@ -3235,12 +3252,12 @@
       "tier": "flash",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.042,
-        "output": 0.184,
-        "cacheRead": 0.041
+        "input": 0.074,
+        "output": 0.24,
+        "cacheRead": 0.02
       },
       "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 131072,
       "released": "2026-08-26",
       "status": "active"
     },
@@ -3286,9 +3303,9 @@
       "tier": "",
       "version": "5.1",
       "costPer1M": {
-        "input": 1.4,
-        "output": 4.4,
-        "cacheRead": 0.26
+        "input": 0.9394,
+        "output": 2.9524,
+        "cacheRead": 0.1745
       },
       "contextWindow": 204800,
       "maxOutput": 131072,
@@ -3370,15 +3387,14 @@
       "tier": "",
       "version": "4.7",
       "costPer1M": {
-        "input": 0.6,
-        "output": 2.2,
-        "cacheRead": 0.11
+        "input": 0.4,
+        "output": 1.75,
+        "cacheRead": 0.08
       },
       "contextWindow": 202752,
       "maxOutput": 131072,
       "released": "2025-12-22",
-      "status": "deprecated",
-      "expires": "2026-12-31"
+      "status": "active"
     },
     "glm-4.6v": {
       "id": "glm-4.6v",
