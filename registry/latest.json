@@ -1,12 +1,12 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-20",
+  "version": "2026-12-21",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-20T12:27:33.054Z",
+  "lastUpdated": "2026-12-21T15:34:49.797Z",
   "modelCount": 195,
   "vendors": {
     "anthropic": "Anthropic",
@@ -485,9 +485,9 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.05,
-        "output": 0.48,
-        "cacheRead": 0.018
+        "input": 0.13,
+        "output": 0.59,
+        "cacheRead": 0.002
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -553,7 +553,7 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.8812,
+        "input": 0.8882,
         "output": 1.5082,
         "cacheRead": 0.2
       },
@@ -896,9 +896,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.0563,
-        "output": 0.1688,
-        "cacheRead": 0.0281
+        "input": 0.075,
+        "output": 0.225,
+        "cacheRead": 0.0375
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -1053,11 +1053,10 @@
       "version": "3",
       "costPer1M": {
         "input": 0.08,
-        "output": 0.45,
-        "cacheRead": 0.04
+        "output": 0.16
       },
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "released": "2025-03-12",
       "status": "active",
       "knowledgeCutoff": "2024-08-31"
@@ -1209,9 +1208,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.015
+        "input": 0.075,
+        "output": 0.3,
+        "cacheRead": 0.0075
       },
       "contextWindow": 1048576,
       "maxOutput": 524288,
@@ -1531,12 +1530,12 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.207,
-        "output": 8.1,
-        "cacheRead": 0.155
+        "input": 0.2298,
+        "output": 8.991,
+        "cacheRead": 0.1721
       },
       "contextWindow": 1048576,
-      "maxOutput": 693000,
+      "maxOutput": 943718,
       "released": "2026-10-23",
       "status": "active"
     },
@@ -1599,14 +1598,15 @@
       "tier": "",
       "version": "2.5",
       "costPer1M": {
-        "input": 0.5,
-        "output": 2.5,
-        "cacheRead": 0.15
+        "input": 0.6,
+        "output": 3,
+        "cacheRead": 0.1
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
       "released": "2026-01-27",
-      "status": "active"
+      "status": "deprecated",
+      "expires": "2027-01-26"
     },
     "gpt-6.3-astra": {
       "id": "gpt-6.3-astra",
@@ -2825,12 +2825,12 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.15,
-        "output": 1,
-        "cacheRead": 0.05
+        "input": 0.065,
+        "output": 0.75,
+        "cacheRead": 0.0325
       },
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 131072,
       "released": "2026-02-25",
       "status": "active"
     },
@@ -2997,11 +2997,12 @@
       "tier": "",
       "version": "3",
       "costPer1M": {
-        "input": 0.09,
-        "output": 0.55
+        "input": 0.14,
+        "output": 0.8,
+        "cacheRead": 0.05
       },
       "contextWindow": 262144,
-      "maxOutput": 16384,
+      "maxOutput": 235929,
       "released": "2025-07-21",
       "status": "active",
       "knowledgeCutoff": "2025-06-30"
@@ -3306,9 +3307,9 @@
       "tier": "",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.0697,
-        "output": 1.4,
-        "cacheRead": 0.0689
+        "input": 0.0774,
+        "output": 1.554,
+        "cacheRead": 0.0765
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -3340,12 +3341,12 @@
       "tier": "",
       "version": "5.1",
       "costPer1M": {
-        "input": 0.94,
-        "output": 2.95,
-        "cacheRead": 0.1701
+        "input": 0.966,
+        "output": 3.036,
+        "cacheRead": 0.1794
       },
       "contextWindow": 204800,
-      "maxOutput": 65535,
+      "maxOutput": 128000,
       "released": "2026-04-07",
       "status": "active"
     },
