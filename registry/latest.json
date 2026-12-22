@@ -1,13 +1,13 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-21",
+  "version": "2026-12-22",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-21T15:34:49.797Z",
-  "modelCount": 195,
+  "lastUpdated": "2026-12-22T14:11:04.549Z",
+  "modelCount": 198,
   "vendors": {
     "anthropic": "Anthropic",
     "openai": "OpenAI",
@@ -23,11 +23,11 @@
   },
   "highlights": {
     "anthropic": {
+      "opus": "claude-opus-5.6",
+      "sonnet": "claude-sonnet-5.6",
       "fable": "claude-fable-5.2",
       "mythos": "claude-mythos-5.2",
-      "haiku": "claude-haiku-5.5",
-      "sonnet": "claude-sonnet-5.5",
-      "opus": "claude-opus-5.5"
+      "haiku": "claude-haiku-5.5"
     },
     "deepseek": {
       "flash": "deepseek-v4.1-flash-1214",
@@ -64,9 +64,9 @@
       "code": "kimi-k2.7-code"
     },
     "openai": {
+      "default": "gpt-6.2-cyber",
       "astra": "gpt-6.3-astra",
       "sol": "gpt-6.2-sol",
-      "default": "gpt-5.6-cyber",
       "terra": "gpt-6.1-terra",
       "luna": "gpt-6-luna",
       "chat": "gpt-chat-latest",
@@ -96,6 +96,42 @@
     }
   },
   "models": {
+    "claude-opus-5.6": {
+      "id": "claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "vendor": "anthropic",
+      "family": "anthropic",
+      "tier": "opus",
+      "version": "5.6",
+      "costPer1M": {
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "released": "2026-12-21",
+      "status": "active",
+      "apiId": "claude-opus-5-6"
+    },
+    "claude-sonnet-5.6": {
+      "id": "claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "anthropic",
+      "family": "anthropic",
+      "tier": "sonnet",
+      "version": "5.6",
+      "costPer1M": {
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1
+      },
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "released": "2026-12-21",
+      "status": "active",
+      "apiId": "claude-sonnet-5-6"
+    },
     "claude-fable-5.2": {
       "id": "claude-fable-5.2",
       "name": "Claude Fable 5.2",
@@ -452,8 +488,8 @@
       "version": "4.1",
       "costPer1M": {
         "input": 0.034,
-        "output": 0.6,
-        "cacheRead": 0.0165
+        "output": 0.46,
+        "cacheRead": 0.009
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -1035,11 +1071,12 @@
       "tier": "gemma",
       "version": "3",
       "costPer1M": {
-        "input": 0.05,
-        "output": 0.1
+        "input": 0.04,
+        "output": 0.05,
+        "cacheRead": 0.02
       },
       "contextWindow": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "released": "2025-03-13",
       "status": "active",
       "knowledgeCutoff": "2024-08-31"
@@ -1196,7 +1233,7 @@
         "cacheRead": 0.05
       },
       "contextWindow": 1048576,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "released": "2026-12-03",
       "status": "active"
     },
@@ -1208,9 +1245,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.075,
-        "output": 0.3,
-        "cacheRead": 0.0075
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.015
       },
       "contextWindow": 1048576,
       "maxOutput": 524288,
@@ -1607,6 +1644,23 @@
       "released": "2026-01-27",
       "status": "deprecated",
       "expires": "2027-01-26"
+    },
+    "gpt-6.2-cyber": {
+      "id": "gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "vendor": "openai",
+      "family": "openai-gpt",
+      "tier": "",
+      "version": "6.2",
+      "costPer1M": {
+        "input": 40,
+        "output": 200,
+        "cacheRead": 2
+      },
+      "contextWindow": 1050000,
+      "maxOutput": 128000,
+      "released": "2026-12-21",
+      "status": "active"
     },
     "gpt-6.3-astra": {
       "id": "gpt-6.3-astra",
@@ -2326,9 +2380,8 @@
       "tier": "oss",
       "version": "120",
       "costPer1M": {
-        "input": 0.037,
-        "output": 0.17,
-        "cacheRead": 0.0185
+        "input": 0.09,
+        "output": 0.36
       },
       "contextWindow": 131072,
       "maxOutput": 117964,
@@ -3290,9 +3343,9 @@
       "tier": "flash",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.042,
-        "output": 0.184,
-        "cacheRead": 0.041
+        "input": 0.11,
+        "output": 0.6,
+        "cacheRead": 0.02
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -3473,24 +3526,24 @@
   },
   "providerModels": {
     "claude": [
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-mythos-5",
       "claude-mythos-5.1",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
-      "claude-opus-5.5",
-      "claude-fable-5.1"
+      "claude-sonnet-5.5"
     ],
     "codex": [
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
       "gpt-5.6-cyber",
-      "gpt-6.1-terra",
-      "gpt-6.1-terra-pro"
+      "gpt-6.1-terra"
     ],
     "gemini": [
       "gemini-helium",
@@ -3503,12 +3556,12 @@
       "gemini-3.8-flash"
     ],
     "cursor": [
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
-      "claude-mythos-5.2",
-      "claude-haiku-5.5",
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
       "gpt-6.2-sol",
-      "gpt-5.6-cyber",
       "gemini-helium",
       "gemini-nano-banana-3",
       "gemini-4-neon",
@@ -3517,23 +3570,23 @@
       "grok-4.5"
     ],
     "copilot": [
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
-      "claude-mythos-5.2",
-      "claude-haiku-5.5",
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
       "gpt-6.2-sol",
-      "gpt-5.6-cyber",
       "gemini-helium",
       "gemini-nano-banana-3",
       "gemini-4-neon"
     ],
     "windsurf": [
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
-      "claude-mythos-5.2",
-      "claude-haiku-5.5",
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
       "gpt-6.2-sol",
-      "gpt-5.6-cyber",
       "gemini-helium",
       "gemini-nano-banana-3",
       "gemini-4-neon"
@@ -3542,32 +3595,32 @@
       "gemini-helium",
       "gemini-nano-banana-3",
       "gemini-4-neon",
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
-      "claude-mythos-5.2",
-      "claude-haiku-5.5",
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
-      "gpt-6.2-sol",
-      "gpt-5.6-cyber"
+      "gpt-6.2-sol"
     ],
     "kiro": [
+      "claude-opus-5.6",
+      "claude-sonnet-5.6",
       "claude-fable-5.2",
       "claude-mythos-5.2",
       "claude-mythos-5",
       "claude-mythos-5.1",
       "claude-haiku-5.5",
-      "claude-sonnet-5.5",
-      "claude-opus-5.5",
-      "claude-fable-5.1"
+      "claude-sonnet-5.5"
     ],
     "openai": [
+      "gpt-6.2-cyber",
       "gpt-6.3-astra",
       "gpt-6.2-astra",
       "gpt-6.2-astra-pro",
       "gpt-6.2-sol",
       "gpt-6.2-sol-pro",
       "gpt-5.6-cyber",
-      "gpt-6.1-terra",
-      "gpt-6.1-terra-pro"
+      "gpt-6.1-terra"
     ]
   },
   "subscriptionProviders": {
