@@ -1,12 +1,12 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-22T14:11:04.549Z",
+  "lastUpdated": "2026-12-23T13:55:45.078Z",
   "modelCount": 198,
   "vendors": {
     "anthropic": "Anthropic",
@@ -487,9 +487,9 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.034,
-        "output": 0.46,
-        "cacheRead": 0.009
+        "input": 0.02,
+        "output": 0.1,
+        "cacheRead": 0.018
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -1071,12 +1071,11 @@
       "tier": "gemma",
       "version": "3",
       "costPer1M": {
-        "input": 0.04,
-        "output": 0.05,
-        "cacheRead": 0.02
+        "input": 0.05,
+        "output": 0.1
       },
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "released": "2025-03-13",
       "status": "active",
       "knowledgeCutoff": "2024-08-31"
@@ -1567,9 +1566,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.2298,
-        "output": 8.991,
-        "cacheRead": 0.1721
+        "input": 0.3,
+        "output": 8,
+        "cacheRead": 0.15
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -1979,9 +1978,9 @@
       "tier": "sol",
       "version": "5.6",
       "costPer1M": {
-        "input": 5,
-        "output": 30,
-        "cacheRead": 0.5
+        "input": 5.5,
+        "output": 33,
+        "cacheRead": 0.55
       },
       "contextWindow": 1050000,
       "maxOutput": 128000,
@@ -2686,7 +2685,8 @@
       "contextWindow": 1000000,
       "maxOutput": 900000,
       "released": "2026-08-12",
-      "status": "active"
+      "status": "deprecated",
+      "expires": "2027-01-19"
     },
     "qwen3.7-flash": {
       "id": "qwen3.7-flash",
@@ -2878,12 +2878,12 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.065,
-        "output": 0.75,
-        "cacheRead": 0.0325
+        "input": 0.15,
+        "output": 1,
+        "cacheRead": 0.05
       },
       "contextWindow": 262144,
-      "maxOutput": 131072,
+      "maxOutput": 235929,
       "released": "2026-02-25",
       "status": "active"
     },
@@ -2979,12 +2979,11 @@
       "tier": "",
       "version": "3",
       "costPer1M": {
-        "input": 0.1,
-        "output": 1.1,
-        "cacheRead": 0.07
+        "input": 0.09,
+        "output": 1.1
       },
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 16384,
       "released": "2025-09-11",
       "status": "active",
       "knowledgeCutoff": "2025-09-30"
@@ -3343,9 +3342,9 @@
       "tier": "flash",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.11,
-        "output": 0.6,
-        "cacheRead": 0.02
+        "input": 0.075,
+        "output": 0.25,
+        "cacheRead": 0.015
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
