@@ -1,12 +1,12 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-23T13:55:45.078Z",
+  "lastUpdated": "2026-12-24T13:58:58.721Z",
   "modelCount": 198,
   "vendors": {
     "anthropic": "Anthropic",
@@ -589,8 +589,8 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.8882,
-        "output": 1.5082,
+        "input": 0.89,
+        "output": 1.5016,
         "cacheRead": 0.2
       },
       "contextWindow": 1048576,
@@ -1209,12 +1209,11 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.05,
-        "output": 0.08,
-        "cacheRead": 0.025
+        "input": 0.02,
+        "output": 0.04
       },
       "contextWindow": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "released": "2024-07-23",
       "status": "active",
       "knowledgeCutoff": "2023-12-31"
@@ -2878,12 +2877,12 @@
       "tier": "",
       "version": "3.5",
       "costPer1M": {
-        "input": 0.15,
+        "input": 0.14,
         "output": 1,
         "cacheRead": 0.05
       },
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 81920,
       "released": "2026-02-25",
       "status": "active"
     },
