@@ -1,12 +1,12 @@
 {
   "$schema": "https://github.com/Phani3108/Cortex/blob/main/registry/README.md",
-  "version": "2026-12-29",
+  "version": "2026-12-30",
   "description": "Cortex Model Registry — pricing and context windows for models used by AI coding tools. Auto-refreshed daily from OpenRouter by .github/workflows/refresh-registry.yml.",
   "source": {
     "name": "OpenRouter",
     "url": "https://openrouter.ai/api/v1/models"
   },
-  "lastUpdated": "2026-12-29T15:06:58.138Z",
+  "lastUpdated": "2026-12-30T14:26:59.307Z",
   "modelCount": 197,
   "vendors": {
     "anthropic": "Anthropic",
@@ -455,7 +455,8 @@
       "contextWindow": 1000000,
       "maxOutput": 64000,
       "released": "2025-09-29",
-      "status": "active",
+      "status": "deprecated",
+      "expires": "2027-03-30",
       "knowledgeCutoff": "2025-01-31",
       "apiId": "claude-sonnet-4-5"
     },
@@ -487,9 +488,9 @@
       "tier": "flash",
       "version": "4.1",
       "costPer1M": {
-        "input": 0.015,
-        "output": 0.06,
-        "cacheRead": 0.0003
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.003
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -589,9 +590,9 @@
       "tier": "pro",
       "version": "4",
       "costPer1M": {
-        "input": 0.89,
-        "output": 1.5069,
-        "cacheRead": 0.2
+        "input": 0.9,
+        "output": 1.7,
+        "cacheRead": 0.08
       },
       "contextWindow": 1048576,
       "maxOutput": 393216,
@@ -932,9 +933,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.075,
-        "output": 0.225,
-        "cacheRead": 0.0375
+        "input": 0.0455,
+        "output": 0.221,
+        "cacheRead": 0.0228
       },
       "contextWindow": 262144,
       "maxOutput": 235929,
@@ -949,9 +950,9 @@
       "tier": "gemma",
       "version": "4",
       "costPer1M": {
-        "input": 0.083,
-        "output": 0.139,
-        "cacheRead": 0.042
+        "input": 0.061,
+        "output": 0.103,
+        "cacheRead": 0.031
       },
       "contextWindow": 262144,
       "maxOutput": 16384,
@@ -1208,9 +1209,9 @@
       "tier": "",
       "version": "3.1",
       "costPer1M": {
-        "input": 0.075,
-        "output": 0.3,
-        "cacheRead": 0.0075
+        "input": 0.15,
+        "output": 0.6,
+        "cacheRead": 0.015
       },
       "contextWindow": 1048576,
       "maxOutput": 524288,
@@ -2557,8 +2558,9 @@
       "tier": "",
       "version": "4",
       "costPer1M": {
-        "input": 0.02,
-        "output": 0.15
+        "input": 0.06,
+        "output": 0.36,
+        "cacheRead": 0.003
       },
       "contextWindow": 1048576,
       "maxOutput": 65536,
@@ -2996,11 +2998,12 @@
       "tier": "",
       "version": "3",
       "costPer1M": {
-        "input": 0.09,
-        "output": 0.3
+        "input": 0.1,
+        "output": 0.32,
+        "cacheRead": 0.05
       },
       "contextWindow": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 65536,
       "released": "2025-07-29",
       "status": "active",
       "knowledgeCutoff": "2025-06-30"
@@ -3340,8 +3343,9 @@
       "tier": "",
       "version": "5.3",
       "costPer1M": {
-        "input": 0.45,
-        "output": 2
+        "input": 0.0774,
+        "output": 1.554,
+        "cacheRead": 0.0765
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
@@ -3356,9 +3360,9 @@
       "tier": "",
       "version": "5.2",
       "costPer1M": {
-        "input": 0.62,
-        "output": 2.42,
-        "cacheRead": 0.14
+        "input": 0.065,
+        "output": 5.2,
+        "cacheRead": 0.055
       },
       "contextWindow": 1048576,
       "maxOutput": 943718,
